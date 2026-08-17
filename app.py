@@ -44,10 +44,10 @@ messages = []
 
 # Accommodation database schema
 ROOMS = {
-    'sandy-bay': {'name': 'The Sandy Bay Hideaway', 'rate': 135},
-    'white-cliff': {'name': 'White Cliff Lookout', 'rate': 165},
-    'tennis-pavilion': {'name': 'The Tennis & Tide Pavilion', 'rate': 185},
-    'old-harry': {'name': 'Old Harry Horizon & Sauna', 'rate': 240}
+    'sandy-bay': {'name': 'The Sandy Bay Hideaway', 'rate': 190},
+    'white-cliff': {'name': 'White Cliff Lookout', 'rate': 220},
+    'tennis-pavilion': {'name': 'The Tennis & Tide Pavilion', 'rate': 250},
+    'old-harry': {'name': 'Old Harry Horizon & Sauna', 'rate': 290}
 }
 
 

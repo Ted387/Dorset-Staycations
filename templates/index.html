@@ -68,13 +68,11 @@
             <div style="background: white; padding: 15px 25px; border-radius: 5px; display: flex; gap: 15px; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.15); color: #333;">
                 <div style="display: flex; flex-direction: column; align-items: center;">
                     <h2 style="font-size: 12px; font-weight: bold; margin: 0 0 5px 0; color: #002040; letter-spacing: 1px; text-align: center;">CHECK-IN</h2>
-                    <!-- Added id attribute -->
                     <input type="date" id="check_in_date" name="check_in_date" required style="border: 1px solid #ccc; padding: 8px; border-radius: 4px;">
                 </div>
 
                 <div style="display: flex; flex-direction: column; align-items: center;">
                     <h2 style="font-size: 12px; font-weight: bold; margin: 0 0 5px 0; color: #002040; letter-spacing: 1px; text-align: center;">CHECK-OUT</h2>
-                    <!-- Added id attribute -->
                     <input type="date" id="check_out_date" name="check_out_date" required style="border: 1px solid #ccc; padding: 8px; border-radius: 4px;">
                 </div>
 
@@ -93,7 +91,6 @@
                 </button>
             </div>
             
-            <!-- Dynamic Placeholder for Live Calculations -->
             <div id="price-preview" style="min-height: 24px; font-weight: bold; font-size: 16px; margin-top: 10px; transition: all 0.3s ease;"></div>
         </form>
     </section>
@@ -102,6 +99,7 @@
         <h2 style="text-align: center; margin-bottom: 40px;">Our Premium Accommodations</h2>
 
         <div style="display: grid; grid-template-columns: repeat(2, 320px); gap: 30px; justify-content: center; margin: 0 auto;">
+            <!-- Property 1 -->
             <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; width: 340px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
                 <div style="display: flex; height: 180px; width: 100%;">
                     <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=400&auto=format&fit=crop" alt="Cottage Interior" style="width: 50%; height: 100%; object-fit: cover;">
@@ -111,7 +109,7 @@
                 <div style="padding: 20px;">
                     <h3 style="margin-top: 0;">The Sandy Bay Hideaway</h3>
                     <p style="color: #666; font-size: 14px; min-height: 60px;">Steps away from the shore, this bright getaway offers unobstructed vistas of the sandy bay, watching the small boats glide across the calm waters.</p>
-                    <p style="font-weight: bold; color: #008080;">From £135 / night</p>
+                    <p style="font-weight: bold; color: #008080;">From £190 / night</p>
 
                     <div style="display: flex; gap: 10px; font-size: 13px; color: #555; margin-top: 10px; border-top: 1px solid #eee; padding-top: 10px;">
                         <span>📶 Free Wi-Fi</span>
@@ -121,6 +119,7 @@
                 </div>
             </div>
 
+            <!-- Property 2 -->
             <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; width: 340px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
                 <div style="display: flex; height: 180px; width: 100%;">
                     <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=400&auto=format&fit=crop" alt="Penthouse Interior" style="width: 50%; height: 100%; object-fit: cover;">
@@ -130,7 +129,7 @@
                 <div style="padding: 20px;">
                     <h3 style="margin-top: 0;">White Cliff Lookout</h3>
                     <p style="color: #666; font-size: 14px; min-height: 60px;">Perched elegantly with sweeping views of the iconic white coastal cliffs and the open, sparkling blue waters of the channel.</p>
-                    <p style="font-weight: bold; color: #008080;">From £165 / night</p>
+                    <p style="font-weight: bold; color: #008080;">From £220 / night</p>
 
                     <div style="display: flex; gap: 10px; font-size: 13px; color: #555; margin-top: 10px; border-top: 1px solid #eee; padding-top: 10px;">
                         <span>📶 Free Wi-Fi</span>
@@ -140,6 +139,7 @@
                 </div>
             </div>
 
+            <!-- Property 3 -->
             <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; width: 320px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden;">
                 <div style="display: flex; height: 180px; width: 100%;">
                     <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=600" alt="Tennis Pavilion Room" style="width: 50%; height: 100%; object-fit: cover;">
@@ -149,7 +149,7 @@
                 <div style="padding: 20px;">
                     <h3 style="margin-top: 0;">The Tennis & Tide Pavilion</h3>
                     <p style="color: #666; font-size: 14px; min-height: 60px;">Nestled among mature pines, this stunning coastal lodge offers an idyllic blend of active leisure and relaxation right by the sea.</p>
-                    <p style="font-weight: bold; color: #008080;">From £185 / night</p>
+                    <p style="font-weight: bold; color: #008080;">From £250 / night</p>
 
                     <div style="display: flex; gap: 10px; font-size: 13px; color: #555; margin-top: 15px;">
                         <span>🎾 Tennis Access</span>
@@ -159,6 +159,7 @@
                 </div>
             </div>
 
+            <!-- Property 4 -->
             <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; width: 320px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden;">
                 <div style="display: flex; height: 180px; width: 100%;">
                     <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=600" alt="Sauna Villa Room" style="width: 50%; height: 100%; object-fit: cover;">
@@ -168,7 +169,7 @@
                 <div style="padding: 20px;">
                     <h3 style="margin-top: 0;">Old Harry Horizon & Sauna</h3>
                     <p style="color: #666; font-size: 14px; min-height: 60px;">Boasting an unmatched, elevated vantage point over the lush green courts directly toward the iconic Old Harry Rocks horizon.</p>
-                    <p style="font-weight: bold; color: #008080;">From £240 / night</p>
+                    <p style="font-weight: bold; color: #008080;">From £290 / night</p>
 
                     <div style="display: flex; gap: 10px; font-size: 13px; color: #555; margin-top: 15px;">
                         <span>🧖‍♂️ Private Sauna</span>
@@ -222,7 +223,6 @@
         const checkOutInput = document.getElementById('check_out_date');
         const previewDiv = document.getElementById('price-preview');
 
-        // Run this logic ONLY after the page completely loads
         window.onload = function() {
             var localDate = new Date();
             var yyyy = localDate.getFullYear();
@@ -230,11 +230,9 @@
             var dd = String(localDate.getDate()).padStart(2, '0');
             var todayFormatted = yyyy + '-' + mm + '-' + dd;
 
-            // Apply the minimum restriction to the calendar UI
             checkInInput.min = todayFormatted;
             checkOutInput.min = todayFormatted;
 
-            // FORCE CLEAR values if the browser autofilled dates in the past
             if (checkInInput.value && checkInInput.value < todayFormatted) {
                 checkInInput.value = '';
             }
@@ -243,7 +241,7 @@
             }
         };
 
-        const AVG_RATE = 165; 
+        const AVG_RATE = 237; 
 
         function updatePricePreview() {
             const checkInVal = checkInInput.value;
@@ -253,7 +251,6 @@
                 const date1 = new Date(checkInVal);
                 const date2 = new Date(checkOutVal);
                 
-                // Calculate difference in nights
                 const timeDiff = date2.getTime() - date1.getTime();
                 const nights = Math.ceil(timeDiff / (1000 * 3600 * 24));
 
